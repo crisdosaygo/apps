@@ -31,7 +31,7 @@ questions:
           label: License Key
           description: |
             Your own BrowserBox license key (bring your own license).</br>
-            Get a license at https://browserbox.io/evaluate
+            Get a license at https://browserbox.io/go/cat-truenas?to=truenas
           schema:
             type: string
             default: ""
